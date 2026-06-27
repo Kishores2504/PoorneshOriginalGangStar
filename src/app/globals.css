@@ -1,0 +1,5 @@
+@import "tailwindcss";
+@import "./style.css";
+@import "./animations.css";
+
+/* Additional Next.js specific overrides can go here */
